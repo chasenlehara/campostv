@@ -1,0 +1,2199 @@
+{
+ "shows": [
+  {
+   "name": "The Office",
+   "year": 2005,
+   "also": [
+    "The Office US"
+   ],
+   "not": [
+    "Koi Pond"
+   ],
+   "christmas": [
+    {
+     "s": 2,
+     "n": 10,
+     "t": "Christmas Party"
+    },
+    {
+     "s": 3,
+     "n": 10,
+     "t": "A Benihana Christmas"
+    },
+    {
+     "s": 3,
+     "n": 11,
+     "t": "A Benihana Christmas"
+    },
+    {
+     "s": 5,
+     "n": 11,
+     "t": "Moroccan Christmas"
+    },
+    {
+     "s": 6,
+     "n": 13,
+     "t": "Secret Santa"
+    },
+    {
+     "s": 7,
+     "n": 11,
+     "t": "Classy Christmas"
+    },
+    {
+     "s": 7,
+     "n": 12,
+     "t": "Classy Christmas"
+    },
+    {
+     "s": 8,
+     "n": 10,
+     "t": "Christmas Wishes"
+    },
+    {
+     "s": 9,
+     "n": 9,
+     "t": "Dwight Christmas"
+    }
+   ],
+   "halloween": [
+    {
+     "s": 2,
+     "n": 5,
+     "t": "Halloween"
+    },
+    {
+     "s": 5,
+     "n": 6,
+     "t": "Employee Transfer"
+    },
+    {
+     "s": 7,
+     "n": 6,
+     "t": "Costume Contest"
+    },
+    {
+     "s": 8,
+     "n": 5,
+     "t": "Spooked"
+    },
+    {
+     "s": 9,
+     "n": 5,
+     "t": "Here Comes Treble"
+    }
+   ]
+  },
+  {
+   "name": "Parks and Recreation",
+   "year": 2009,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 2,
+     "n": 12,
+     "t": "Christmas Scandal"
+    },
+    {
+     "s": 4,
+     "n": 10,
+     "t": "Citizen Knope"
+    },
+    {
+     "s": 5,
+     "n": 9,
+     "t": "Ron and Diane"
+    }
+   ],
+   "halloween": [
+    {
+     "s": 2,
+     "n": 7,
+     "t": "Greg Pikitis"
+    },
+    {
+     "s": 4,
+     "n": 5,
+     "t": "Meet n Greet"
+    },
+    {
+     "s": 5,
+     "n": 5,
+     "t": "Halloween Surprise"
+    },
+    {
+     "s": 6,
+     "n": 7,
+     "t": "Recall Vote"
+    }
+   ]
+  },
+  {
+   "name": "New Girl",
+   "year": 2011,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 1,
+     "n": 9,
+     "t": "The 23rd"
+    },
+    {
+     "s": 2,
+     "n": 11,
+     "t": "Santa"
+    },
+    {
+     "s": 4,
+     "n": 11,
+     "t": "LAXmas"
+    },
+    {
+     "s": 6,
+     "n": 10,
+     "t": "Christmas Eve Eve"
+    }
+   ],
+   "halloween": [
+    {
+     "s": 2,
+     "n": 6,
+     "t": "Halloween"
+    },
+    {
+     "s": 3,
+     "n": 6,
+     "t": "Keaton"
+    }
+   ]
+  },
+  {
+   "name": "Bob’s Burgers",
+   "year": 2011,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 3,
+     "n": 9,
+     "t": "God Rest Ye Merry Gentle-Mannequins"
+    },
+    {
+     "s": 4,
+     "n": 8,
+     "t": "Christmas in the Car"
+    },
+    {
+     "s": 5,
+     "n": 6,
+     "t": "Father of the Bob"
+    },
+    {
+     "s": 6,
+     "n": 5,
+     "t": "Nice-Capades"
+    },
+    {
+     "s": 7,
+     "n": 7,
+     "t": "The Last Gingerbread House on the Left"
+    },
+    {
+     "s": 8,
+     "n": 6,
+     "t": "The Bleakening"
+    },
+    {
+     "s": 8,
+     "n": 7,
+     "t": "The Bleakening"
+    },
+    {
+     "s": 9,
+     "n": 10,
+     "t": "Better Off Sled"
+    },
+    {
+     "s": 10,
+     "n": 10,
+     "t": "Have Yourself a Maily Linda Christmas"
+    },
+    {
+     "s": 11,
+     "n": 10,
+     "t": "Yachty or Nice"
+    },
+    {
+     "s": 12,
+     "n": 10,
+     "t": "Gene’s Christmas Break"
+    },
+    {
+     "s": 13,
+     "n": 10,
+     "t": "The Plight Before Christmas"
+    },
+    {
+     "s": 14,
+     "n": 10,
+     "t": "The Nightmare 2 Days Before Christmas"
+    },
+    {
+     "s": 15,
+     "n": 9,
+     "t": "Dog Christmas Day After Afternoon"
+    },
+    {
+     "s": 16,
+     "n": 9,
+     "t": "It’s a Stunterful Life"
+    }
+   ],
+   "halloween": [
+    {
+     "s": 3,
+     "n": 2,
+     "t": "Full Bars"
+    },
+    {
+     "s": 4,
+     "n": 2,
+     "t": "Fort Night"
+    },
+    {
+     "s": 5,
+     "n": 2,
+     "t": "Tina and the Real Ghost"
+    },
+    {
+     "s": 6,
+     "n": 3,
+     "t": "The Hauntening"
+    },
+    {
+     "s": 7,
+     "n": 3,
+     "t": "Teen-a Witch"
+    },
+    {
+     "s": 8,
+     "n": 3,
+     "t": "The Wolf of Wharf Street"
+    },
+    {
+     "s": 9,
+     "n": 4,
+     "t": "Nightmare on Ocean Avenue Street"
+    },
+    {
+     "s": 10,
+     "n": 4,
+     "t": "Pig Trouble in Little Tina"
+    },
+    {
+     "s": 11,
+     "n": 4,
+     "t": "Heartbreak Hotel-oween"
+    },
+    {
+     "s": 12,
+     "n": 3,
+     "t": "The Pumpkinening"
+    },
+    {
+     "s": 13,
+     "n": 6,
+     "t": "Apple Gore-chard"
+    },
+    {
+     "s": 0,
+     "n": 0,
+     "t": "For Whom the Doll Toes"
+    },
+    {
+     "s": 0,
+     "n": 0,
+     "t": "The Twinnening"
+    }
+   ]
+  },
+  {
+   "name": "Brooklyn Nine-Nine",
+   "year": 2013,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 1,
+     "n": 11,
+     "t": "Christmas"
+    },
+    {
+     "s": 2,
+     "n": 10,
+     "t": "The Pontiac Bandit Returns"
+    },
+    {
+     "s": 3,
+     "n": 10,
+     "t": "Yippie Kayak"
+    },
+    {
+     "s": 4,
+     "n": 10,
+     "t": "Captain Latvia"
+    }
+   ],
+   "halloween": [
+    {
+     "s": 1,
+     "n": 6,
+     "t": "Halloween"
+    },
+    {
+     "s": 2,
+     "n": 4,
+     "t": "Halloween II"
+    },
+    {
+     "s": 3,
+     "n": 5,
+     "t": "Halloween III"
+    },
+    {
+     "s": 0,
+     "n": 0,
+     "t": "Halloween IV"
+    },
+    {
+     "s": 5,
+     "n": 4,
+     "t": "HalloVeen"
+    }
+   ]
+  },
+  {
+   "name": "Friends",
+   "year": 1994,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 1,
+     "n": 10,
+     "t": "The One with the Monkey"
+    },
+    {
+     "s": 2,
+     "n": 9,
+     "t": "The One with Phoebe’s Dad"
+    },
+    {
+     "s": 3,
+     "n": 10,
+     "t": "The One Where Rachel Quits"
+    },
+    {
+     "s": 4,
+     "n": 10,
+     "t": "The One with the Girl from Poughkeepsie"
+    },
+    {
+     "s": 5,
+     "n": 10,
+     "t": "The One with the Inappropriate Sister"
+    },
+    {
+     "s": 6,
+     "n": 10,
+     "t": "The One with the Routine"
+    },
+    {
+     "s": 7,
+     "n": 10,
+     "t": "The One with the Holiday Armadillo"
+    },
+    {
+     "s": 8,
+     "n": 11,
+     "t": "The One with Ross’s Step Forward"
+    },
+    {
+     "s": 8,
+     "n": 11,
+     "t": "The One with the Creepy Holiday Card"
+    },
+    {
+     "s": 9,
+     "n": 10,
+     "t": "The One with Christmas in Tulsa"
+    }
+   ],
+   "halloween": [
+    {
+     "s": 8,
+     "n": 6,
+     "t": "The One with the Halloween Party"
+    }
+   ]
+  },
+  {
+   "name": "How I Met Your Mother",
+   "year": 2005,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 2,
+     "n": 11,
+     "t": "How Lily Stole Christmas"
+    },
+    {
+     "s": 4,
+     "n": 11,
+     "t": "Little Minnesota"
+    },
+    {
+     "s": 6,
+     "n": 12,
+     "t": "False Positive"
+    },
+    {
+     "s": 7,
+     "n": 12,
+     "t": "Symphony of Illumination"
+    },
+    {
+     "s": 0,
+     "n": 0,
+     "t": "The Final Page"
+    }
+   ],
+   "halloween": [
+    {
+     "s": 1,
+     "n": 6,
+     "t": "Slutty Pumpkin"
+    },
+    {
+     "s": 7,
+     "n": 8,
+     "t": "The Slutty Pumpkin Returns"
+    }
+   ]
+  },
+  {
+   "name": "Community",
+   "year": 2009,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 1,
+     "n": 12,
+     "t": "Comparative Religion"
+    },
+    {
+     "s": 2,
+     "n": 11,
+     "t": "Abed’s Uncontrollable Christmas"
+    },
+    {
+     "s": 3,
+     "n": 10,
+     "t": "Regional Holiday Music"
+    },
+    {
+     "s": 4,
+     "n": 10,
+     "t": "Intro to Knots"
+    }
+   ],
+   "halloween": [
+    {
+     "s": 0,
+     "n": 0,
+     "t": "Introduction to Statistics"
+    },
+    {
+     "s": 2,
+     "n": 6,
+     "t": "Epidemiology"
+    },
+    {
+     "s": 0,
+     "n": 0,
+     "t": "Horror Fiction in Seven Spooky Steps"
+    },
+    {
+     "s": 4,
+     "n": 2,
+     "t": "Paranormal Parentage"
+    }
+   ]
+  },
+  {
+   "name": "Modern Family",
+   "year": 2009,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 1,
+     "n": 10,
+     "t": "Undeck the Halls"
+    },
+    {
+     "s": 3,
+     "n": 10,
+     "t": "Express Christmas"
+    },
+    {
+     "s": 5,
+     "n": 10,
+     "t": "The Old Man & the Tree"
+    },
+    {
+     "s": 0,
+     "n": 0,
+     "t": "The Day We Almost Died"
+    },
+    {
+     "s": 7,
+     "n": 9,
+     "t": "White Christmas"
+    },
+    {
+     "s": 11,
+     "n": 9,
+     "t": "The Last Christmas"
+    }
+   ],
+   "halloween": [
+    {
+     "s": 2,
+     "n": 6,
+     "t": "Halloween"
+    },
+    {
+     "s": 4,
+     "n": 5,
+     "t": "Open House of Horrors"
+    },
+    {
+     "s": 0,
+     "n": 0,
+     "t": "It’s the Great Pumpkin, Phil Dunphy"
+    }
+   ]
+  },
+  {
+   "name": "30 Rock",
+   "year": 2006,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 2,
+     "n": 9,
+     "t": "Ludachristmas"
+    },
+    {
+     "s": 3,
+     "n": 6,
+     "t": "Christmas Special"
+    },
+    {
+     "s": 4,
+     "n": 8,
+     "t": "Secret Santa"
+    },
+    {
+     "s": 5,
+     "n": 10,
+     "t": "Christmas Attack Zone"
+    }
+   ],
+   "halloween": [
+    {
+     "s": 0,
+     "n": 0,
+     "t": "Stone Mountain"
+    }
+   ]
+  },
+  {
+   "name": "Superstore",
+   "year": 2015,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 2,
+     "n": 9,
+     "t": "Seasonal Help"
+    },
+    {
+     "s": 3,
+     "n": 7,
+     "t": "Christmas Eve"
+    }
+   ],
+   "halloween": []
+  },
+  {
+   "name": "Abbott Elementary",
+   "year": 2021,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 2,
+     "n": 10,
+     "t": "Holiday Hookah"
+    }
+   ],
+   "halloween": [
+    {
+     "s": 0,
+     "n": 0,
+     "t": "Candy Zombies"
+    }
+   ]
+  },
+  {
+   "name": "Ghosts",
+   "year": 2021,
+   "also": [
+    "Ghosts US"
+   ],
+   "not": [],
+   "christmas": [],
+   "halloween": []
+  },
+  {
+   "name": "The Simpsons",
+   "year": 1989,
+   "also": [],
+   "not": [],
+   "christmas": [],
+   "halloween": [
+    {
+     "s": 0,
+     "n": 0,
+     "t": "Treehouse of Horror"
+    }
+   ]
+  },
+  {
+   "name": "Seinfeld",
+   "year": 1989,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 4,
+     "n": 13,
+     "t": "The Pick"
+    },
+    {
+     "s": 0,
+     "n": 0,
+     "t": "The Red Dot"
+    },
+    {
+     "s": 9,
+     "n": 10,
+     "t": "The Strike"
+    }
+   ],
+   "halloween": []
+  },
+  {
+   "name": "It’s Always Sunny in Philadelphia",
+   "year": 2005,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 6,
+     "n": 13,
+     "t": "A Very Sunny Christmas"
+    }
+   ],
+   "halloween": [
+    {
+     "s": 0,
+     "n": 0,
+     "t": "Who Got Dee Pregnant"
+    }
+   ]
+  },
+  {
+   "name": "Schitt’s Creek",
+   "year": 2015,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 0,
+     "n": 0,
+     "t": "Merry Christmas, Johnny Rose"
+    }
+   ],
+   "halloween": []
+  },
+  {
+   "name": "Ted Lasso",
+   "year": 2020,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 0,
+     "n": 0,
+     "t": "Carol of the Bells"
+    }
+   ],
+   "halloween": []
+  },
+  {
+   "name": "The Middle",
+   "year": 2009,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 1,
+     "n": 10,
+     "t": "Christmas"
+    },
+    {
+     "s": 2,
+     "n": 10,
+     "t": "A Simple Christmas"
+    },
+    {
+     "s": 3,
+     "n": 11,
+     "t": "A Christmas Gift"
+    },
+    {
+     "s": 4,
+     "n": 9,
+     "t": "Christmas Help"
+    },
+    {
+     "s": 5,
+     "n": 9,
+     "t": "The Christmas Tree"
+    },
+    {
+     "s": 6,
+     "n": 9,
+     "t": "The Christmas Wall"
+    },
+    {
+     "s": 7,
+     "n": 10,
+     "t": "Not So Silent Night"
+    },
+    {
+     "s": 8,
+     "n": 9,
+     "t": "A Very Marry Christmas"
+    },
+    {
+     "s": 9,
+     "n": 10,
+     "t": "The Christmas Miracle"
+    }
+   ],
+   "halloween": []
+  },
+  {
+   "name": "Everybody Loves Raymond",
+   "year": 1996,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 1,
+     "n": 12,
+     "t": "The Ball"
+    },
+    {
+     "s": 2,
+     "n": 12,
+     "t": "All I Want for Christmas"
+    },
+    {
+     "s": 3,
+     "n": 12,
+     "t": "The Toaster"
+    },
+    {
+     "s": 4,
+     "n": 11,
+     "t": "The Christmas Picture"
+    },
+    {
+     "s": 5,
+     "n": 11,
+     "t": "Christmas Present"
+    },
+    {
+     "s": 6,
+     "n": 12,
+     "t": "Season’s Greetings"
+    },
+    {
+     "s": 7,
+     "n": 11,
+     "t": "The Thought That Counts"
+    },
+    {
+     "s": 8,
+     "n": 10,
+     "t": "Jazz Records"
+    }
+   ],
+   "halloween": []
+  },
+  {
+   "name": "The King of Queens",
+   "year": 1998,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 1,
+     "n": 11,
+     "t": "Noel Cowards"
+    },
+    {
+     "s": 2,
+     "n": 12,
+     "t": "Net Prophets"
+    },
+    {
+     "s": 3,
+     "n": 11,
+     "t": "Better Camera"
+    },
+    {
+     "s": 4,
+     "n": 12,
+     "t": "Ovary Action"
+    },
+    {
+     "s": 5,
+     "n": 11,
+     "t": "Mentalo Case"
+    },
+    {
+     "s": 6,
+     "n": 11,
+     "t": "Santa Claustrophobia"
+    },
+    {
+     "s": 7,
+     "n": 7,
+     "t": "Silent Mike"
+    },
+    {
+     "s": 8,
+     "n": 11,
+     "t": "Baker’s Doesn’t"
+    }
+   ],
+   "halloween": []
+  },
+  {
+   "name": "That ’70s Show",
+   "year": 1998,
+   "also": [
+    "That 70s Show"
+   ],
+   "not": [],
+   "christmas": [
+    {
+     "s": 1,
+     "n": 12,
+     "t": "The Best Christmas Ever"
+    },
+    {
+     "s": 3,
+     "n": 9,
+     "t": "Hyde’s Christmas Rager"
+    },
+    {
+     "s": 4,
+     "n": 12,
+     "t": "An Eric Forman Christmas"
+    },
+    {
+     "s": 6,
+     "n": 7,
+     "t": "Christmas"
+    },
+    {
+     "s": 7,
+     "n": 11,
+     "t": "Winter"
+    }
+   ],
+   "halloween": []
+  },
+  {
+   "name": "Psych",
+   "year": 2006,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 2,
+     "n": 10,
+     "t": "Gus’s Dad May Have Killed an Old Guy"
+    },
+    {
+     "s": 3,
+     "n": 9,
+     "t": "Christmas Joy"
+    },
+    {
+     "s": 5,
+     "n": 14,
+     "t": "The Polarizing Express"
+    }
+   ],
+   "halloween": []
+  },
+  {
+   "name": "Monk",
+   "year": 2002,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 4,
+     "n": 9,
+     "t": "Mr. Monk and the Secret Santa"
+    },
+    {
+     "s": 5,
+     "n": 9,
+     "t": "Mr. Monk Meets His Dad"
+    },
+    {
+     "s": 6,
+     "n": 10,
+     "t": "Mr. Monk and the Man Who Shot Santa Claus"
+    },
+    {
+     "s": 7,
+     "n": 9,
+     "t": "Mr. Monk and the Miracle"
+    }
+   ],
+   "halloween": []
+  },
+  {
+   "name": "Scrubs",
+   "year": 2001,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 1,
+     "n": 11,
+     "t": "My Own Personal Jesus"
+    },
+    {
+     "s": 4,
+     "n": 12,
+     "t": "My Best Moment"
+    }
+   ],
+   "halloween": []
+  },
+  {
+   "name": "Everybody Hates Chris",
+   "year": 2005,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 1,
+     "n": 11,
+     "t": "Everybody Hates Christmas"
+    },
+    {
+     "s": 2,
+     "n": 10,
+     "t": "Everybody Hates Kris"
+    },
+    {
+     "s": 3,
+     "n": 10,
+     "t": "Everybody Hates Kwanzaa"
+    }
+   ],
+   "halloween": []
+  },
+  {
+   "name": "George Lopez",
+   "year": 2002,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 2,
+     "n": 11,
+     "t": "Meet the Cuban Parents"
+    },
+    {
+     "s": 3,
+     "n": 12,
+     "t": "Christmas Punch"
+    },
+    {
+     "s": 5,
+     "n": 11,
+     "t": "George Is Being Elfish"
+    }
+   ],
+   "halloween": []
+  },
+  {
+   "name": "Two and a Half Men",
+   "year": 2003,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 3,
+     "n": 11,
+     "t": "Santa’s Village of the Damned"
+    },
+    {
+     "s": 4,
+     "n": 11,
+     "t": "Walnuts and Demerol"
+    },
+    {
+     "s": 7,
+     "n": 11,
+     "t": "Warning, It’s Dirty"
+    },
+    {
+     "s": 9,
+     "n": 12,
+     "t": "One False Move, Zimbabwe"
+    },
+    {
+     "s": 10,
+     "n": 11,
+     "t": "Give Santa a Tail-Hole"
+    },
+    {
+     "s": 11,
+     "n": 10,
+     "t": "On Vodka, on Soda, on Blender, on Mixer"
+    }
+   ],
+   "halloween": []
+  },
+  {
+   "name": "The Big Bang Theory",
+   "year": 2007,
+   "also": [],
+   "not": [],
+   "christmas": [],
+   "halloween": []
+  },
+  {
+   "name": "Family Guy",
+   "year": 1999,
+   "also": [],
+   "not": [],
+   "christmas": [],
+   "halloween": []
+  },
+  {
+   "name": "American Dad!",
+   "year": 2005,
+   "also": [],
+   "not": [],
+   "christmas": [],
+   "halloween": []
+  },
+  {
+   "name": "South Park",
+   "year": 1997,
+   "also": [],
+   "not": [],
+   "christmas": [],
+   "halloween": []
+  },
+  {
+   "name": "Black-ish",
+   "year": 2014,
+   "also": [],
+   "not": [],
+   "christmas": [],
+   "halloween": []
+  },
+  {
+   "name": "The Goldbergs",
+   "year": 2013,
+   "also": [],
+   "not": [],
+   "christmas": [],
+   "halloween": []
+  },
+  {
+   "name": "The Fresh Prince of Bel-Air",
+   "year": 1990,
+   "also": [],
+   "not": [],
+   "christmas": [],
+   "halloween": []
+  },
+  {
+   "name": "Boy Meets World",
+   "year": 1993,
+   "also": [],
+   "not": [],
+   "christmas": [],
+   "halloween": []
+  },
+  {
+   "name": "Frasier",
+   "year": 1993,
+   "also": [],
+   "not": [],
+   "christmas": [],
+   "halloween": []
+  },
+  {
+   "name": "Roseanne",
+   "year": 1988,
+   "also": [],
+   "not": [],
+   "christmas": [
+    {
+     "s": 3,
+     "n": 13,
+     "t": "The Courtship of Eddie, Dan’s Father"
+    },
+    {
+     "s": 5,
+     "n": 12,
+     "t": "It’s No Place Like Home for the Holidays"
+    }
+   ],
+   "halloween": []
+  }
+ ],
+ "christmasMovies": [
+  {
+   "name": "Christmas Favorites",
+   "titles": [
+    {
+     "names": [
+      "Home Alone"
+     ],
+     "year": 1990
+    },
+    {
+     "names": [
+      "Elf"
+     ],
+     "year": 2003
+    },
+    {
+     "names": [
+      "National Lampoon’s Christmas Vacation",
+      "Christmas Vacation"
+     ],
+     "year": 1989
+    },
+    {
+     "names": [
+      "How the Grinch Stole Christmas",
+      "The Grinch"
+     ],
+     "year": 2000
+    },
+    {
+     "names": [
+      "The Polar Express"
+     ],
+     "year": 2004
+    },
+    {
+     "names": [
+      "A Christmas Story"
+     ],
+     "year": 1983
+    },
+    {
+     "names": [
+      "The Santa Clause"
+     ],
+     "year": 1994
+    },
+    {
+     "names": [
+      "Home Alone 2: Lost in New York",
+      "Home Alone 2"
+     ],
+     "year": 1992
+    },
+    {
+     "names": [
+      "It’s a Wonderful Life"
+     ],
+     "year": 1946
+    },
+    {
+     "names": [
+      "Die Hard"
+     ],
+     "year": 1988
+    },
+    {
+     "names": [
+      "Love Actually"
+     ],
+     "year": 2003
+    },
+    {
+     "names": [
+      "The Nightmare Before Christmas",
+      "Tim Burton’s The Nightmare Before Christmas"
+     ],
+     "year": 1993
+    },
+    {
+     "names": [
+      "The Muppet Christmas Carol"
+     ],
+     "year": 1992
+    },
+    {
+     "names": [
+      "The Grinch",
+      "Dr. Seuss’ The Grinch"
+     ],
+     "year": 2018
+    },
+    {
+     "names": [
+      "Klaus"
+     ],
+     "year": 2019
+    },
+    {
+     "names": [
+      "Miracle on 34th Street"
+     ],
+     "year": 1994
+    },
+    {
+     "names": [
+      "Miracle on 34th Street"
+     ],
+     "year": 1947
+    },
+    {
+     "names": [
+      "White Christmas"
+     ],
+     "year": 1954
+    },
+    {
+     "names": [
+      "Scrooged"
+     ],
+     "year": 1988
+    },
+    {
+     "names": [
+      "The Holiday"
+     ],
+     "year": 2006
+    },
+    {
+     "names": [
+      "Jingle All the Way"
+     ],
+     "year": 1996
+    },
+    {
+     "names": [
+      "A Charlie Brown Christmas"
+     ],
+     "year": 1965
+    },
+    {
+     "names": [
+      "Rudolph the Red-Nosed Reindeer"
+     ],
+     "year": 1964
+    },
+    {
+     "names": [
+      "Frosty the Snowman"
+     ],
+     "year": 1969
+    },
+    {
+     "names": [
+      "How the Grinch Stole Christmas",
+      "Dr. Seuss’ How the Grinch Stole Christmas"
+     ],
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "name": "Harry Potter",
+   "titles": [
+    {
+     "names": [
+      "Harry Potter and the Sorcerer’s Stone",
+      "Harry Potter and the Philosopher’s Stone"
+     ],
+     "year": 2001
+    },
+    {
+     "names": [
+      "Harry Potter and the Chamber of Secrets"
+     ],
+     "year": 2002
+    },
+    {
+     "names": [
+      "Harry Potter and the Prisoner of Azkaban"
+     ],
+     "year": 2004
+    },
+    {
+     "names": [
+      "Harry Potter and the Goblet of Fire"
+     ],
+     "year": 2005
+    },
+    {
+     "names": [
+      "Harry Potter and the Order of the Phoenix"
+     ],
+     "year": 2007
+    },
+    {
+     "names": [
+      "Harry Potter and the Half-Blood Prince"
+     ],
+     "year": 2009
+    },
+    {
+     "names": [
+      "Harry Potter and the Deathly Hallows: Part 1"
+     ],
+     "year": 2010
+    },
+    {
+     "names": [
+      "Harry Potter and the Deathly Hallows: Part 2"
+     ],
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "name": "Christmas for the Whole Family",
+   "titles": [
+    {
+     "names": [
+      "The Santa Clause 2"
+     ],
+     "year": 2002
+    },
+    {
+     "names": [
+      "The Santa Clause 3: The Escape Clause"
+     ],
+     "year": 2006
+    },
+    {
+     "names": [
+      "The Christmas Chronicles"
+     ],
+     "year": 2018
+    },
+    {
+     "names": [
+      "The Christmas Chronicles: Part Two",
+      "The Christmas Chronicles 2"
+     ],
+     "year": 2020
+    },
+    {
+     "names": [
+      "Arthur Christmas"
+     ],
+     "year": 2011
+    },
+    {
+     "names": [
+      "A Christmas Carol",
+      "Disney’s A Christmas Carol"
+     ],
+     "year": 2009
+    },
+    {
+     "names": [
+      "Mickey’s Christmas Carol"
+     ],
+     "year": 1983
+    },
+    {
+     "names": [
+      "Rise of the Guardians"
+     ],
+     "year": 2012
+    },
+    {
+     "names": [
+      "Noelle"
+     ],
+     "year": 2019
+    },
+    {
+     "names": [
+      "Spirited"
+     ],
+     "year": 2022
+    },
+    {
+     "names": [
+      "That Christmas"
+     ],
+     "year": 2024
+    },
+    {
+     "names": [
+      "Jack Frost"
+     ],
+     "year": 1998
+    },
+    {
+     "names": [
+      "8-Bit Christmas"
+     ],
+     "year": 2021
+    },
+    {
+     "names": [
+      "Candy Cane Lane"
+     ],
+     "year": 2023
+    },
+    {
+     "names": [
+      "The Best Christmas Pageant Ever"
+     ],
+     "year": 2024
+    },
+    {
+     "names": [
+      "Fred Claus"
+     ],
+     "year": 2007
+    },
+    {
+     "names": [
+      "Ernest Saves Christmas"
+     ],
+     "year": 1988
+    },
+    {
+     "names": [
+      "I’ll Be Home for Christmas"
+     ],
+     "year": 1998
+    },
+    {
+     "names": [
+      "Edward Scissorhands"
+     ],
+     "year": 1990
+    },
+    {
+     "names": [
+      "Home Sweet Home Alone"
+     ],
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "name": "Christmas for Grown-Ups",
+   "titles": [
+    {
+     "names": [
+      "Die Hard 2",
+      "Die Hard 2: Die Harder"
+     ],
+     "year": 1990
+    },
+    {
+     "names": [
+      "Bad Santa"
+     ],
+     "year": 2003
+    },
+    {
+     "names": [
+      "The Night Before"
+     ],
+     "year": 2015
+    },
+    {
+     "names": [
+      "Four Christmases"
+     ],
+     "year": 2008
+    },
+    {
+     "names": [
+      "Office Christmas Party"
+     ],
+     "year": 2016
+    },
+    {
+     "names": [
+      "Violent Night"
+     ],
+     "year": 2022
+    },
+    {
+     "names": [
+      "Gremlins"
+     ],
+     "year": 1984
+    },
+    {
+     "names": [
+      "Krampus"
+     ],
+     "year": 2015
+    },
+    {
+     "names": [
+      "Red One"
+     ],
+     "year": 2024
+    },
+    {
+     "names": [
+      "The Family Stone"
+     ],
+     "year": 2005
+    },
+    {
+     "names": [
+      "Last Christmas"
+     ],
+     "year": 2019
+    },
+    {
+     "names": [
+      "Happiest Season"
+     ],
+     "year": 2020
+    },
+    {
+     "names": [
+      "Trading Places"
+     ],
+     "year": 1983
+    },
+    {
+     "names": [
+      "Lethal Weapon"
+     ],
+     "year": 1987
+    },
+    {
+     "names": [
+      "Batman Returns"
+     ],
+     "year": 1992
+    },
+    {
+     "names": [
+      "The Holdovers"
+     ],
+     "year": 2023
+    },
+    {
+     "names": [
+      "Daddy’s Home 2",
+      "Daddy’s Home Two"
+     ],
+     "year": 2017
+    },
+    {
+     "names": [
+      "A Bad Moms Christmas"
+     ],
+     "year": 2017
+    },
+    {
+     "names": [
+      "Deck the Halls"
+     ],
+     "year": 2006
+    },
+    {
+     "names": [
+      "Christmas with the Kranks"
+     ],
+     "year": 2004
+    },
+    {
+     "names": [
+      "Just Friends"
+     ],
+     "year": 2005
+    },
+    {
+     "names": [
+      "While You Were Sleeping"
+     ],
+     "year": 1995
+    },
+    {
+     "names": [
+      "Black Christmas"
+     ],
+     "year": 1974
+    },
+    {
+     "names": [
+      "Kiss Kiss Bang Bang"
+     ],
+     "year": 2005
+    }
+   ]
+  }
+ ],
+ "halloweenMovies": [
+  {
+   "name": "Halloween Favorites",
+   "titles": [
+    {
+     "names": [
+      "Hocus Pocus"
+     ],
+     "year": 1993
+    },
+    {
+     "names": [
+      "Beetlejuice"
+     ],
+     "year": 1988
+    },
+    {
+     "names": [
+      "Halloween"
+     ],
+     "year": 1978
+    },
+    {
+     "names": [
+      "The Addams Family"
+     ],
+     "year": 1991
+    },
+    {
+     "names": [
+      "Ghostbusters"
+     ],
+     "year": 1984
+    },
+    {
+     "names": [
+      "The Nightmare Before Christmas",
+      "Tim Burton’s The Nightmare Before Christmas"
+     ],
+     "year": 1993
+    },
+    {
+     "names": [
+      "Casper"
+     ],
+     "year": 1995
+    },
+    {
+     "names": [
+      "Scream"
+     ],
+     "year": 1996
+    },
+    {
+     "names": [
+      "Addams Family Values"
+     ],
+     "year": 1993
+    },
+    {
+     "names": [
+      "Coraline"
+     ],
+     "year": 2009
+    },
+    {
+     "names": [
+      "Hocus Pocus 2"
+     ],
+     "year": 2022
+    },
+    {
+     "names": [
+      "Beetlejuice Beetlejuice",
+      "Beetlejuice 2"
+     ],
+     "year": 2024
+    },
+    {
+     "names": [
+      "Practical Magic"
+     ],
+     "year": 1998
+    },
+    {
+     "names": [
+      "Halloweentown"
+     ],
+     "year": 1998
+    },
+    {
+     "names": [
+      "It’s the Great Pumpkin, Charlie Brown"
+     ],
+     "year": 1966
+    },
+    {
+     "names": [
+      "Sleepy Hollow"
+     ],
+     "year": 1999
+    },
+    {
+     "names": [
+      "Trick ’r Treat"
+     ],
+     "year": 2007
+    },
+    {
+     "names": [
+      "Young Frankenstein"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "name": "Harry Potter",
+   "titles": [
+    {
+     "names": [
+      "Harry Potter and the Sorcerer’s Stone",
+      "Harry Potter and the Philosopher’s Stone"
+     ],
+     "year": 2001
+    },
+    {
+     "names": [
+      "Harry Potter and the Chamber of Secrets"
+     ],
+     "year": 2002
+    },
+    {
+     "names": [
+      "Harry Potter and the Prisoner of Azkaban"
+     ],
+     "year": 2004
+    },
+    {
+     "names": [
+      "Harry Potter and the Goblet of Fire"
+     ],
+     "year": 2005
+    },
+    {
+     "names": [
+      "Harry Potter and the Order of the Phoenix"
+     ],
+     "year": 2007
+    },
+    {
+     "names": [
+      "Harry Potter and the Half-Blood Prince"
+     ],
+     "year": 2009
+    },
+    {
+     "names": [
+      "Harry Potter and the Deathly Hallows: Part 1"
+     ],
+     "year": 2010
+    },
+    {
+     "names": [
+      "Harry Potter and the Deathly Hallows: Part 2"
+     ],
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "name": "Not Too Scary",
+   "titles": [
+    {
+     "names": [
+      "Hotel Transylvania"
+     ],
+     "year": 2012
+    },
+    {
+     "names": [
+      "Hotel Transylvania 2"
+     ],
+     "year": 2015
+    },
+    {
+     "names": [
+      "Hotel Transylvania 3: Summer Vacation"
+     ],
+     "year": 2018
+    },
+    {
+     "names": [
+      "Hotel Transylvania: Transformania"
+     ],
+     "year": 2022
+    },
+    {
+     "names": [
+      "Corpse Bride",
+      "Tim Burton’s Corpse Bride"
+     ],
+     "year": 2005
+    },
+    {
+     "names": [
+      "Frankenweenie"
+     ],
+     "year": 2012
+    },
+    {
+     "names": [
+      "Monster House"
+     ],
+     "year": 2006
+    },
+    {
+     "names": [
+      "ParaNorman"
+     ],
+     "year": 2012
+    },
+    {
+     "names": [
+      "Goosebumps"
+     ],
+     "year": 2015
+    },
+    {
+     "names": [
+      "Goosebumps 2: Haunted Halloween"
+     ],
+     "year": 2018
+    },
+    {
+     "names": [
+      "The Haunted Mansion"
+     ],
+     "year": 2003
+    },
+    {
+     "names": [
+      "Haunted Mansion"
+     ],
+     "year": 2023
+    },
+    {
+     "names": [
+      "The Addams Family"
+     ],
+     "year": 2019
+    },
+    {
+     "names": [
+      "Ghostbusters II",
+      "Ghostbusters 2"
+     ],
+     "year": 1989
+    },
+    {
+     "names": [
+      "The Witches"
+     ],
+     "year": 1990
+    },
+    {
+     "names": [
+      "Scooby-Doo"
+     ],
+     "year": 2002
+    },
+    {
+     "names": [
+      "Hubie Halloween"
+     ],
+     "year": 2020
+    },
+    {
+     "names": [
+      "Death Becomes Her"
+     ],
+     "year": 1992
+    },
+    {
+     "names": [
+      "Edward Scissorhands"
+     ],
+     "year": 1990
+    },
+    {
+     "names": [
+      "Halloweentown II: Kalabar’s Revenge"
+     ],
+     "year": 2001
+    },
+    {
+     "names": [
+      "Shaun of the Dead"
+     ],
+     "year": 2004
+    },
+    {
+     "names": [
+      "What We Do in the Shadows"
+     ],
+     "year": 2014
+    },
+    {
+     "names": [
+      "Twitches"
+     ],
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "name": "Scary",
+   "titles": [
+    {
+     "names": [
+      "The Conjuring"
+     ],
+     "year": 2013
+    },
+    {
+     "names": [
+      "It"
+     ],
+     "year": 2017
+    },
+    {
+     "names": [
+      "It Chapter Two",
+      "It: Chapter Two"
+     ],
+     "year": 2019
+    },
+    {
+     "names": [
+      "A Nightmare on Elm Street"
+     ],
+     "year": 1984
+    },
+    {
+     "names": [
+      "Friday the 13th"
+     ],
+     "year": 1980
+    },
+    {
+     "names": [
+      "The Exorcist"
+     ],
+     "year": 1973
+    },
+    {
+     "names": [
+      "The Shining"
+     ],
+     "year": 1980
+    },
+    {
+     "names": [
+      "Halloween"
+     ],
+     "year": 2018
+    },
+    {
+     "names": [
+      "Halloween Kills"
+     ],
+     "year": 2021
+    },
+    {
+     "names": [
+      "Halloween Ends"
+     ],
+     "year": 2022
+    },
+    {
+     "names": [
+      "Insidious"
+     ],
+     "year": 2010
+    },
+    {
+     "names": [
+      "Sinister"
+     ],
+     "year": 2012
+    },
+    {
+     "names": [
+      "Poltergeist"
+     ],
+     "year": 1982
+    },
+    {
+     "names": [
+      "The Conjuring 2"
+     ],
+     "year": 2016
+    },
+    {
+     "names": [
+      "Scream 2"
+     ],
+     "year": 1997
+    },
+    {
+     "names": [
+      "Scream"
+     ],
+     "year": 2022
+    },
+    {
+     "names": [
+      "Get Out"
+     ],
+     "year": 2017
+    },
+    {
+     "names": [
+      "Hereditary"
+     ],
+     "year": 2018
+    },
+    {
+     "names": [
+      "Smile"
+     ],
+     "year": 2022
+    },
+    {
+     "names": [
+      "The Ring"
+     ],
+     "year": 2002
+    },
+    {
+     "names": [
+      "The Blair Witch Project"
+     ],
+     "year": 1999
+    },
+    {
+     "names": [
+      "Paranormal Activity"
+     ],
+     "year": 2007
+    },
+    {
+     "names": [
+      "The Texas Chain Saw Massacre",
+      "The Texas Chainsaw Massacre"
+     ],
+     "year": 1974
+    },
+    {
+     "names": [
+      "Saw"
+     ],
+     "year": 2004
+    },
+    {
+     "names": [
+      "Child’s Play"
+     ],
+     "year": 1988
+    },
+    {
+     "names": [
+      "The Cabin in the Woods"
+     ],
+     "year": 2011
+    },
+    {
+     "names": [
+      "M3GAN"
+     ],
+     "year": 2022
+    },
+    {
+     "names": [
+      "Barbarian"
+     ],
+     "year": 2022
+    },
+    {
+     "names": [
+      "Talk to Me"
+     ],
+     "year": 2023
+    },
+    {
+     "names": [
+      "Krampus"
+     ],
+     "year": 2015
+    }
+   ]
+  }
+ ]
+}

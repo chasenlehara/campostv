@@ -1,0 +1,44 @@
+# Builds the app on a Mac in the cloud and takes screenshots of the demo. No signing, no login.
+name: Build
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["**.md"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: build
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: |
+          set -o pipefail
+          xcodebuild -version
+          xcodebuild build -project CamposTV.xcodeproj -scheme CamposTV -configuration Debug \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
+            ARCHS=arm64 CODE_SIGNING_ALLOWED=NO 2>&1 | tee build.log | grep -E "error:|warning: .*CamposTV|BUILD" || { tail -60 build.log; exit 1; }
+      - name: Screenshots
+        run: |
+          mkdir -p shots
+          ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')][-1])")
+          xcrun simctl boot "$ID"; xcrun simctl bootstatus "$ID"
+          xcrun simctl install "$ID" build/Build/Products/Debug-iphonesimulator/CamposTV.app
+          for t in 0 1 2 3 4; do
+            xcrun simctl launch --terminate-running-process "$ID" com.adrian.campostv.ios -demo YES -tab $t
+            sleep 8
+            xcrun simctl io "$ID" screenshot "shots/tab$t.png"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: result
+          path: |
+            build.log
+            shots
+          retention-days: 7
