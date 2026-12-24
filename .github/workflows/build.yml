@@ -40,7 +40,7 @@ jobs:
           (cd .github/test && python3 -m http.server 8099 >/dev/null 2>&1 &)
           shot() { # name, seconds to wait, launch arguments
             n=$1; w=$2; shift 2
-            xcrun simctl launch --terminate-running-process "$ID" com.adrian.campostv.ios -demo YES "$@"
+            xcrun simctl launch --terminate-running-process "$ID" dev.chasen.CamposTV -demo YES "$@"
             sleep "$w"
             xcrun simctl io "$ID" screenshot --type=jpeg "shots/$n.jpg"
           }
