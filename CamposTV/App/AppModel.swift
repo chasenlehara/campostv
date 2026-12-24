@@ -44,7 +44,6 @@ final class AppModel: ObservableObject {
     @Published private(set) var holidayEpisodes: [Holiday: [HolidayEpisode]] = [:]
     @Published private(set) var holidaysLeft: Int?
     @Published var saved = Saved() { didSet { if saved != oldValue { saveSoon() } } }
-    @Published private(set) var serviceNames = UserDefaults.standard.dictionary(forKey: "serviceNames") as? [String: String] ?? [:]
     @Published var playing: PlayRequest?
     @Published var toast: String?
     @Published var problem: String?
@@ -234,39 +233,6 @@ final class AppModel: ObservableObject {
             if e.lead.plot.isEmpty { e.lead.plot = h.plot }
             return e
         }
-    }
-
-    // MARK: Streaming pages
-
-    /// The pages worth showing: ones your provider has categories for, or all of them with a TMDB key.
-    var services: [Service] {
-        Service.all.filter { s in isDemo || (s.tmdb != nil && !tmdbKey.isEmpty) || library.categories.contains { s.category.test($0.name) } }.map(named)
-    }
-    func named(_ s: Service) -> Service {
-        var s = s
-        if let n = serviceNames[s.id], !n.isEmpty { s.name = n }
-        return s
-    }
-    func rename(_ s: Service, to name: String) {
-        serviceNames[s.id] = name.trimmed.isEmpty ? nil : String(name.trimmed.prefix(24))
-        UserDefaults.standard.set(serviceNames, forKey: "serviceNames")
-    }
-
-    func contents(of s: Service) async -> Service.Contents {
-        let lib = library
-        if isDemo { // the demo has no such categories, so deal its titles out
-            let n = Service.all.firstIndex { $0.id == s.id } ?? 0
-            func mine(_ i: Int) -> Bool { i % 3 == n % 3 }
-            return Service.Contents(channels: lib.channels.filter { mine($0.id) }, movies: lib.movies.filter { mine($0.lead.id) }, series: lib.series.filter { mine($0.lead.id) })
-        }
-        return await Task.detached { lib.contents(of: s) }.value
-    }
-
-    func popular(on s: Service) async -> (movies: [Entry], series: [Entry]) {
-        if tmdbKey.isEmpty || isDemo { return ([], []) }
-        let t = Trending(key: tmdbKey), mine = turn
-        let shows = (try? await t.popular(s, .series)) ?? [], films = (try? await t.popular(s, .movie)) ?? []
-        return mine == turn ? (matched(films, .movie), matched(shows, .series)) : ([], [])
     }
 
     // MARK: Holidays

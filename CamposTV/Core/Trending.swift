@@ -29,20 +29,6 @@ struct Trending {
         return out
     }
 
-    /// What's popular on one service in the US right now.
-    func popular(_ s: Service, _ kind: Kind) async throws -> [Hit] {
-        guard let name = s.tmdb else { return [] }
-        let t = kind == .movie ? "movie" : "tv"
-        let list = J.list(try await get("watch/providers/" + t, ["watch_region": "US"])["results"]).compactMap(J.dict)
-        let ids = list.filter { let n = J.text($0["provider_name"]); return name.test(n) && !n.lowercased().contains("channel") }.map { J.text($0["provider_id"]) }
-        if ids.isEmpty { return [] }
-        var out: [Hit] = []
-        for p in 1...3 {
-            out += Self.read(try await get("discover/" + t, ["watch_region": "US", "with_watch_providers": ids.joined(separator: "|"), "with_watch_monetization_types": "flatrate", "sort_by": "popularity.desc"], page: p), kind)
-        }
-        return out
-    }
-
     static func read(_ j: [String: Any], _ kind: Kind) -> [Hit] {
         J.list(j["results"]).compactMap(J.dict).map { o in
             let b = J.text(o["backdrop_path"])

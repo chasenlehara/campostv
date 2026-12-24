@@ -15,14 +15,6 @@ struct HomeView: View {
                 Shelf("Favorites", Array((model.favorites(.movie) + model.favorites(.series)).prefix(30))) { Poster(entry: $0) }
                 let live = model.liveNow
                 Shelf("Live Now", live) { ChannelCard(channel: $0, list: live) }
-                let services = model.services
-                if !services.isEmpty {
-                    VStack(alignment: .leading, spacing: 12) {
-                        Text("Streaming").font(.title3.bold()).accessibilityAddTraits(.isHeader)
-                        LazyVGrid(columns: wideColumns, spacing: 12) { ForEach(services) { ServiceTile(service: $0) } }
-                    }
-                    .padding(.horizontal, Look.edge)
-                }
                 if let h = Holiday.inSeason() { SeasonShelf(holiday: h) }
                 TopTen(title: shows.isEmpty ? "Top Rated Shows" : "Top 10 Shows This Week", entries: shows.isEmpty ? lib.topSeries : shows)
                 Shelf("New Movies", Array(lib.newMovies.prefix(24))) { Poster(entry: $0) }

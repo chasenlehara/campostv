@@ -41,7 +41,6 @@ struct SettingsView: View {
                         ForEach(Language.names, id: \.0) { Text($0.1).tag($0.0) }
                     }
                     NavigationLink("Hidden Categories") { HiddenView() }
-                    NavigationLink("Streaming Page Names") { NamesView() }
                 } header: { Text("What You See") } footer: { Text("Other languages stay in your library. They’re just listed after the one you pick.") }
                 Section {
                     Toggle("Use the Second Player First", isOn: $compat)
@@ -90,23 +89,6 @@ private struct HiddenView: View {
         .searchable(text: $text)
         .navigationTitle("Hidden Categories")
         .onDisappear { if changed { Task { await model.rebuild() } } }
-    }
-}
-
-private struct NamesView: View {
-    @EnvironmentObject private var model: AppModel
-    @State private var text: [String: String] = [:]
-
-    var body: some View {
-        Form {
-            Section {
-                ForEach(Service.all) { s in
-                    TextField("Name", text: Binding(get: { text[s.id] ?? model.named(s).name }, set: { text[s.id] = $0 }))
-                }
-            } footer: { Text("Clear a name to go back to the original.") }
-        }
-        .navigationTitle("Streaming Page Names")
-        .onDisappear { for s in Service.all { if let t = text[s.id] { model.rename(s, to: t) } } }
     }
 }
 
