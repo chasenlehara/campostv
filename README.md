@@ -14,8 +14,6 @@ A native SwiftUI player for Xtream providers. No accounts, no server, no analyti
 
 ## Put it on Adrian's iPhone
 
-He wants this only for himself, so it needs no App Store listing and no review.
-
 1. In Xcode: Integrate > Clone, and paste this repo's address. Open `CamposTV.xcodeproj` and wait for the package to download.
 2. Click the blue CamposTV icon > Signing & Capabilities, and pick your team. Change the bundle identifier if Xcode says it's taken.
 3. On developer.apple.com > Devices, register the iPhone identifier (UDID) Adrian sends you.
