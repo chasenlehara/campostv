@@ -6,7 +6,7 @@ on:
     paths-ignore: ["**.md"]
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write # only to save screenshots to their own branch
 concurrency:
   group: build
   cancel-in-progress: true
@@ -29,16 +29,28 @@ jobs:
           ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')][-1])")
           xcrun simctl boot "$ID"; xcrun simctl bootstatus "$ID"
           xcrun simctl install "$ID" build/Build/Products/Debug-iphonesimulator/CamposTV.app
-          for t in 0 1 2 3 4; do
-            xcrun simctl launch --terminate-running-process "$ID" com.adrian.campostv.ios -demo YES -tab $t
-            sleep 8
-            xcrun simctl io "$ID" screenshot "shots/tab$t.png"
-          done
-      - uses: actions/upload-artifact@v4
+          (cd .github/test && python3 -m http.server 8099 >/dev/null 2>&1 &)
+          shot() { # name, seconds to wait, launch arguments
+            n=$1; w=$2; shift 2
+            xcrun simctl launch --terminate-running-process "$ID" com.adrian.campostv.ios -demo YES "$@"
+            sleep "$w"
+            xcrun simctl io "$ID" screenshot --type=jpeg "shots/$n.jpg"
+          }
+          shot 0-home 9 -tab 0
+          shot 1-live 6 -tab 1
+          shot 2-movies 6 -tab 2
+          shot 3-shows 6 -tab 3
+          shot 4-search 6 -tab 4
+          for p in service holiday movie show settings; do shot "5-$p" 6 -page $p; done
+          shot 6-play-demo 14 -page player
+          shot 6-play-live 14 -page live
+          shot 6-play-mp4 9 -page player -video http://127.0.0.1:8099/clip.mp4
+          shot 6-play-mkv 12 -page player -video http://127.0.0.1:8099/clip.mkv
+          shot 6-play-missing 40 -page player -video http://127.0.0.1:8099/nothing.mp4
+      - name: Save screenshots to the screenshots branch
         if: always()
-        with:
-          name: result
-          path: |
-            build.log
-            shots
-          retention-days: 7
+        run: |
+          mkdir -p shots; tail -400 build.log > shots/build.txt || true
+          cd shots; git init -q -b screenshots; git add -A
+          git -c user.name=build -c user.email=build@users.noreply.github.com commit -qm "Screenshots from ${{ github.sha }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" screenshots

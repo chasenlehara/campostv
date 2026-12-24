@@ -382,6 +382,9 @@ final class AppModel: ObservableObject {
     }
 
     func sources(_ i: PlayItem) async -> [Source] {
+        #if DEBUG
+        if isDemo, let v = UserDefaults.standard.string(forKey: "video"), let u = URL(string: v) { return [Source(url: u, native: Xtream.native(u.pathExtension), label: "test")] }
+        #endif
         if isDemo { return [Source(url: Demo.video, native: true, label: "demo")] }
         return await provider?.sources(i.kind, id: i.contentID, ext: i.ext) ?? []
     }

@@ -35,7 +35,7 @@ Check on a real phone: demo video, a live channel, an MP4 movie, an MKV movie, r
 
 ## Cloud build
 
-Every push builds the app on a GitHub Mac and takes demo screenshots (Actions tab > Build > result). In a private repo this uses the monthly Actions allowance.
+Every push builds the app on a GitHub Mac and takes demo screenshots (see the `screenshots` branch). In a private repo this uses the monthly Actions allowance.
 
 ## Before any public release
 

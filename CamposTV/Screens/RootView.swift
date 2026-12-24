@@ -10,7 +10,12 @@ struct RootView: View {
             case .starting: ProgressView()
             case .signedOut: SignInView(first: true)
             case .loading(let text): LoadingView(text: text)
-            case .ready: Tabs()
+            case .ready:
+                #if DEBUG
+                if model.isDemo, let page = UserDefaults.standard.string(forKey: "page") { Preview(page: page) } else { Tabs() }
+                #else
+                Tabs()
+                #endif
             }
         }
         .overlay(alignment: .bottom) {
@@ -108,3 +113,29 @@ struct SignInView: View {
         }
     }
 }
+
+#if DEBUG
+/// Opens one page straight away, for the cloud build's screenshots.
+private struct Preview: View {
+    @EnvironmentObject private var model: AppModel
+    var page: String
+
+    var body: some View {
+        NavigationStack { content.pages() }.task {
+            if page == "player", let e = model.library.movies.first { await model.play(e) }
+            if page == "live", let c = model.library.channels.first { model.play(c, in: model.library.channels) }
+        }
+    }
+
+    @ViewBuilder private var content: some View {
+        switch page {
+        case "service": ServiceView(service: Service.all[1])
+        case "holiday": HolidayView(holiday: .christmas)
+        case "movie": if let e = model.library.movies.first { DetailView(entry: e) }
+        case "show": if let e = model.library.series.first { DetailView(entry: e) }
+        case "settings": SettingsView()
+        default: Color.black
+        }
+    }
+}
+#endif
