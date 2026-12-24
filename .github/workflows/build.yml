@@ -23,12 +23,20 @@ jobs:
           xcodebuild build -project CamposTV.xcodeproj -scheme CamposTV -configuration Debug \
             -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
             ARCHS=arm64 CODE_SIGNING_ALLOWED=NO 2>&1 | tee build.log | grep -E "error:|warning: .*CamposTV|BUILD" || { tail -60 build.log; exit 1; }
+      - name: Build for real iPhones (Release, unsigned)
+        run: |
+          set -o pipefail
+          xcodebuild build -project CamposTV.xcodeproj -scheme CamposTV -configuration Release \
+            -destination 'generic/platform=iOS' -derivedDataPath build CODE_SIGNING_ALLOWED=NO 2>&1 | tee release.log | grep -E "error:|BUILD" || { tail -60 release.log; exit 1; }
       - name: Screenshots
         run: |
           mkdir -p shots
-          ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')][-1])")
-          xcrun simctl boot "$ID"; xcrun simctl bootstatus "$ID"
-          xcrun simctl install "$ID" build/Build/Products/Debug-iphonesimulator/CamposTV.app
+          use() { # newest simulator whose name starts with $1
+            ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith(sys.argv[1])][-1])" "$1")
+            xcrun simctl boot "$ID"; xcrun simctl bootstatus "$ID"
+            xcrun simctl install "$ID" build/Build/Products/Debug-iphonesimulator/CamposTV.app
+          }
+          use "iPhone 16 Pro"
           (cd .github/test && python3 -m http.server 8099 >/dev/null 2>&1 &)
           shot() { # name, seconds to wait, launch arguments
             n=$1; w=$2; shift 2
@@ -42,11 +50,15 @@ jobs:
           shot 3-shows 6 -tab 3
           shot 4-search 6 -tab 4
           for p in service holiday movie show settings; do shot "5-$p" 6 -page $p; done
+          shot 6-play-controls 5 -page player -video http://127.0.0.1:8099/clip.mp4
           shot 6-play-demo 14 -page player
           shot 6-play-live 14 -page live
           shot 6-play-mp4 9 -page player -video http://127.0.0.1:8099/clip.mp4
           shot 6-play-mkv 12 -page player -video http://127.0.0.1:8099/clip.mkv
           shot 6-play-missing 40 -page player -video http://127.0.0.1:8099/nothing.mp4
+          xcrun simctl shutdown "$ID"; use "iPad"
+          shot 7-ipad-home 12 -tab 0
+          shot 7-ipad-movies 6 -tab 2
       - name: Save screenshots to the screenshots branch
         if: always()
         run: |

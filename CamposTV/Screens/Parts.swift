@@ -223,7 +223,7 @@ struct Nothing: View {
     }
 }
 
-let posterColumns = [GridItem(.adaptive(minimum: 104, maximum: 170), spacing: 12, alignment: .top)]
+let posterColumns = [GridItem(.adaptive(minimum: 98, maximum: 170), spacing: 12, alignment: .top)]
 let wideColumns = [GridItem(.adaptive(minimum: 158, maximum: 280), spacing: 14, alignment: .top)]
 
 extension View {

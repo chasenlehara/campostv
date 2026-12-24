@@ -7,13 +7,10 @@ A native SwiftUI player for Xtream providers. No accounts, no server, no analyti
 
 ## Status
 
-**This has never been compiled in Xcode or run on a device.** It was written on Linux.
-
-- `Core/` was compiled and tested there against a fake provider.
-- `AppModel` and `PlayerModel` were compiled and tested there with scripted video engines.
-- The screens and `Engines.swift` were only type-checked, against hand-written stand-ins for Apple's frameworks.
-
-Expect a few small compile errors and some layout fixes on the first run. Real video playback is untested.
+- Builds with no errors in Xcode 16.4, for the simulator and (unsigned) for real iPhones.
+- In the iPhone simulator, the demo opens and plays an HLS stream and an MP4 with AVPlayer, and an MKV with VLCKit.
+- Sign-in, library, search, resume, next episode and reconnecting were tested against a fake provider.
+- **Not tested yet:** a real iPhone, a real provider, AirPlay, picture in picture, and rotation.
 
 ## Put it on Adrian's iPhone
 
