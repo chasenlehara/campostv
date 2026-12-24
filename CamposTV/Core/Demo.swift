@@ -28,7 +28,7 @@ enum Demo {
         ("The Glasshouse", "Drama", "Three siblings, one skyscraper, no agreement.", 2024, 8.5),
         ("Fable Creek", "Family", "A town where every tall tale turns out to be slightly true.", 2026, 8.1),
         ("Night Kitchen", "Comedy", "The best restaurant in the city opens at 1 a.m.", 2025, 8.6),
-        ("Outer Banks of Time", "Sci-Fi", "A salvage crew pulls up tomorrow’s wreckage.", 2026, 7.9),
+        ("Outer Shoals of Time", "Sci-Fi", "A salvage crew pulls up tomorrow’s wreckage.", 2026, 7.9),
         ("Station Echo", "Sci-Fi", "Six scientists. Seven sets of footprints.", 2025, 8.3),
         ("Long Shadow County", "Crime", "Everyone confessed.", 2024, 8),
         ("Starling & Co.", "Family", "A detective agency run entirely by one family.", 2026, 7.8),
@@ -36,7 +36,7 @@ enum Demo {
     ]
     private static let channels: [(String, String, [(String, String)])] = [
         ("Citywide News", "News", [("Morning Desk", "The day’s top stories."), ("The Briefing", "Headlines in half an hour."), ("Market Hour", "What moved and why.")]),
-        ("Pitch Sports", "Sports", [("Baseball Tonight Live", "Scores and highlights."), ("Extra Innings", "The late games."), ("Hot Stove", "Winter moves and rumors.")]),
+        ("Pitch Sports", "Sports", [("Tonight’s Scoreboard", "Scores and highlights."), ("Late Games", "The late games."), ("Winter Moves", "Winter moves and rumors.")]),
         ("Courtside", "Sports", [("Pregame", "Tip-off is close."), ("Basketball: East vs West", "Live from the arena."), ("The Locker Room", "Postgame.")]),
         ("Fairway", "Sports", [("Links Classic, Round 2", "Live coverage."), ("Swing School", "Fix your slice.")]),
         ("Reel One", "Movies", [("Copper Sky", "A pilot, a debt, and one working engine."), ("Glass Season", "A window washer sees too much.")]),
