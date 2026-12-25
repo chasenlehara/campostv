@@ -231,5 +231,6 @@ extension View {
     func pages() -> some View {
         navigationDestination(for: Entry.self) { DetailView(entry: $0) }
             .navigationDestination(for: Holiday.self) { HolidayView(holiday: $0) }
+            .navigationDestination(for: Service.self) { ServiceView(service: $0) }
     }
 }

@@ -84,7 +84,7 @@ enum TitleCleaner {
     private static let word = RX("[^\\s/&-]+")
     private static let notTagWord = RX("[^A-Za-z0-9+ ]")
 
-    /// "EN | ACTION MOVIES" -> "Action Movies". The language code stays only when two categories would look the same.
+    /// "EN | NETFLIX MOVIES" -> "Netflix Movies". The language code stays only when two categories would look the same.
     static func label(_ cats: [Category]) -> [Category] {
         let made = cats.map { c -> (Category, String, String) in
             let code = notTagWord.replace(pipe.first(c.name)?.groups[0] ?? "", with: "").trimmed.uppercased()

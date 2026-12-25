@@ -129,6 +129,7 @@ private struct Preview: View {
 
     @ViewBuilder private var content: some View {
         switch page {
+        case "service": ServiceView(service: Service.all[1])
         case "holiday": HolidayView(holiday: .christmas)
         case "movie": if let e = model.library.movies.first { DetailView(entry: e) }
         case "show": if let e = model.library.series.first { DetailView(entry: e) }

@@ -35,6 +35,7 @@ Every push builds the app on a GitHub Mac and takes demo screenshots (see the `s
 ## Before any public release
 
 - **Guideline 5.2.2:** an app that shows content from a third-party service needs permission from that service, and Apple can ask for proof. Don't put a provider's address or login in the app, the screenshots or the review notes unless that provider is licensed.
+- **Streaming pages:** remove `Services.swift` and `ServiceView.swift` first. The names are nicknames, but each page still stands for a real company's service, so new labels don't settle guidelines 5.2.1, 5.2.2 or 4.1.
 - **Guideline 5.2.1:** `Holidays.json` names real shows and movies. They only appear when they're in the user's own library, but don't use them in screenshots or the description.
 - `NSAllowsArbitraryLoads` is on because users type their own server address and many providers only offer http. Apple asks for a reason.
 - VLCKit is LGPL 2.1. It's credited in Settings > Licenses. Check that you're happy with the terms.

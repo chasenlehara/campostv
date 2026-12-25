@@ -49,7 +49,7 @@ jobs:
           shot 2-movies 6 -tab 2
           shot 3-shows 6 -tab 3
           shot 4-search 6 -tab 4
-          for p in holidaymovie show settings; do shot "5-$p" 6 -page $p; done
+          for p in service holiday movie show settings; do shot "5-$p" 6 -page $p; done
           shot 6-play-controls 5 -page player -video http://127.0.0.1:8099/clip.mp4
           shot 6-play-demo 14 -page player
           shot 6-play-live 14 -page live
